@@ -1,5 +1,6 @@
 Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder dokumentiert. Aufgeteilt und gearbeitet wurde grundsätzlich in Teams aus zwei Personen, weshalb die Beschreibungen teils sehr ähnlich ausfallen.
 
+## Gruppe 1
 ### Niko Biebl:
 - Konzeption des Forschungsprojekts
 - Ausfüllen des Strukturblatts
@@ -12,8 +13,7 @@ Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder
 - Paper Lead
 - Kapitel: 2 (ca. 3 Seiten)
 
-### David D’Amico:
-
+## Gruppe 2
 ### John-Thomas Dietmar Ebert: 
 - Data Engineering
 - Data Collection
@@ -26,4 +26,7 @@ Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder
 - Documentation
 Chapters: 3.1, 3.3 & 3.4
 
+## Gruppe 3
 ### Philipp Staufenberger:
+
+### David D’Amico:

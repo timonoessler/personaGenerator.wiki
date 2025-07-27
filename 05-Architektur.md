@@ -102,18 +102,15 @@ src/
 
 ```mermaid
 flowchart LR
-  subgraph INPUT
-    A1[Fragen (JSON)]
-    A2[Persona-Datensatz (CSV)]
-    A3[Mapping und Namensliste]
-    A4[INPUT DONE]
-  end
+  A1[Fragen (JSON)]
+  A2[Persona-Datensatz (CSV)]
+  A3[Mapping und Namensliste]
 
-  A2 --> A4
-  A3 --> A4
-  A1 --> C1[answerer.py]
-  A4 --> B1[persona_generator.py]
+  A2 --> B1[persona_generator.py]
+  A3 --> B1
   B1 --> B2[persona_results.json]
+
+  A1 --> C1[answerer.py]
   B2 --> C1
   C1 --> D1[persona_beer_answers_regional.json]
 ```

@@ -19,7 +19,7 @@ graph TD
 
 ## Komponentenbeschreibung
 
-### 1. **`dataset_generator.py`** – 🏭 Datenfabrik
+### 1. **`dataset_generator.py`** – Datenfabrik
 
 Erzeugt 500 realistische, zufallsbasierte Demografie-Einträge für Generation Z:
 - Altersgruppen & Geschlecht

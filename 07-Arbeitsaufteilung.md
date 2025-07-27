@@ -15,18 +15,29 @@ Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder
 
 ## Gruppe 2
 ### John-Thomas Dietmar Ebert: 
-- Data Engineering
-- Data Collection
-- Process Visualisation 
-- Chapter: 3.2
+- Zusammentragen der statistischen Daten zur Erstellung der Personas
+- Erstellung der Feature-Verteilungen
+- Visualisierung des Gesamtprozesses und der einzelnen Teilprozesse des Frameworks
+- Verfassen von Kapitel 3.2
 
 ### Timo Nössler: 
-- Prompt-Engineering
-- Dataset & Persona Generation
-- Documentation
-Chapters: 3.1, 3.3 & 3.4
+- Konzeptionierung, Erstellen und itterieren der verschiedenen Prompt-Evolutionsstufen
+- Programmierung des Dataset & Persoa Generators
+- Aufbau und Pflege des Wikis sowie der Dokumentation
+- Verfassen von Kapitel 3.1, 3.2, 3.3 & 3.4
 
 ## Gruppe 3
 ### Philipp Staufenberger:
+- Data Exploration des Originaldatensatzes
+- Statistischer Vergleich
+- Erstellung der Präsentationsunterlagen
+- Erstellung Werbeclip Kier
+- Datenauswertung für Visualisierungen Kapitel 4
+- Verfassen von Kapitel 4 
 
 ### David D’Amico:
+- Data Exploration des Originaldatensatzes
+- Statistischer Vergleich
+- Erstellung der Präsentationsunterlagen
+- Erstellung Werbeclip Kier
+- Verfassen von Kapitel 4 

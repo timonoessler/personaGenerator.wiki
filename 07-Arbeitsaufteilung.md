@@ -1,4 +1,6 @@
-Niko Biebel:
+Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder dokumentiert. 
+
+###Niko Biebl:
 
 David D’Amico:
 

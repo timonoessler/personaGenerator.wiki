@@ -1,11 +1,11 @@
-Niko Biebl
+Niko Biebel:
 
-Julian Marquardt
+David D’Amico:
 
-Timo Nössler
+John-Thomas Dietmar Ebert: Data Engineering, Data Collection, Process Visualisation, Chapter: 3.2
 
-John-Thomas Dietbar Ebert
+Julian Marquardt:
 
-Phillip Staufenberger
+Timo Nössler: Prompt-Engineering, Dataset & Persona Generation, Documentation, Chapters: 3.1, 3.3 & 3.4
 
-David D'Amico
+Philipp Staufenberger:

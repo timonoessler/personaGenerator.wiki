@@ -13,6 +13,9 @@ Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder
 ### Julian Marquardt:
 
 ### Timo Nössler: 
-Prompt-Engineering, Dataset & Persona Generation, Documentation, Chapters: 3.1, 3.3 & 3.4
+Prompt-Engineering
+Dataset & Persona Generation
+Documentation
+Chapters: 3.1, 3.3 & 3.4
 
 ### Philipp Staufenberger:

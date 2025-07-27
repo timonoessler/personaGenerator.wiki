@@ -100,21 +100,20 @@ src/
 
 ## Datenfluss (vereinfacht)
 
-```mermaid
-flowchart LR
+```flowchart LR
   subgraph INPUT
-    A1[📋 Fragen (JSON)]
-    A2[📄 Persona-Datensatz (CSV)]
-    A3[🔤 Mapping & Namen]
+    A1[Fragen (JSON)]
+    A2[Persona-Datensatz (CSV)]
+    A3[Mapping und Namensliste]
   end
 
-  A2 --> B1[🧠 persona_generator.py]
+  A2 --> B1[persona_generator.py]
   A3 --> B1
-  B1 --> B2[👥 persona_results.json]
+  B1 --> B2[persona_results.json]
 
-  A1 --> C1[📬 answerer.py]
+  A1 --> C1[answerer.py]
   B2 --> C1
-  C1 --> D1[✅ persona_beer_answers_regional.json]
+  C1 --> D1[persona_beer_answers_regional.json]
 ```
 
 ---

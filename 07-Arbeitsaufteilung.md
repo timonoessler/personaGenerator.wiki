@@ -1,4 +1,4 @@
-Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder dokumentiert. 
+Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder dokumentiert. Aufgeteilt und gearbeitet wurde grundsätzlich in Teams aus zwei Personen, weshalb die Beschreibungen teils sehr ähnlich ausfallen.
 
 ### Niko Biebl:
 - Konzeption des Forschungsprojekts

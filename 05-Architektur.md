@@ -100,7 +100,8 @@ src/
 
 ## Datenfluss (vereinfacht)
 
-```flowchart LR
+```mermaid
+flowchart LR
   subgraph INPUT
     A1[Fragen (JSON)]
     A2[Persona-Datensatz (CSV)]

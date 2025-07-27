@@ -1,4 +1,4 @@
-# 📄 BISE Submission Guidelines (Zusammenfassung auf Deutsch)
+# BISE Submission Guidelines (Zusammenfassung auf Deutsch)
 
 ## Review-Prozess
 - **Double-Blind Peer Review**: Weder Autor:innen noch Reviewer kennen die Identität der jeweils anderen Partei.

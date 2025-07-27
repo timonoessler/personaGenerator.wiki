@@ -1,103 +1,138 @@
-# Projekt-Dokumentation: Generation Z – Fragebogenexplorer
+# Projektdokumentation: Generation Z – Fragebogenexplorer
 
-Diese Dokumentation beschreibt die Module und Funktionen des Projekts zum Vergleich von Original- und synthetischen Fragebogendaten der Generation Z.
-
----
-
-## Struktur der Module
-
-### `app.py`
-
-Streamlit-Webanwendung zur interaktiven Visualisierung und zum Vergleich von Original- und synthetischen Umfragedaten.
-
-**Funktionen:**
-- Lädt Originaldaten (`xlsx`) und synthetische Antworten (`json`)
-- Zeigt Fragen zur Auswahl an (basierend auf `question_meta`)
-- Visualisiert Antwortverteilungen (Barplots oder Freitext-Top10)
-- Ermöglicht Vergleich Original vs. Synthese
-
-**Verwendete Module:** `streamlit`, `meta`, `data_loader`, `explore`
+Diese Dokumentation beschreibt detailliert die Funktionsweise der Module und deren Zusammenspiel im Projekt zur Analyse und zum Vergleich von Original- und synthetisch erzeugten Umfragedaten der Generation Z.
 
 ---
 
-### `data_loader.py`
+## Webanwendung (Streamlit-Frontend)
 
-Lädt und verarbeitet die Originaldaten und die synthetisch generierten Personas.
+Die Weboberfläche basiert auf **Streamlit** und ermöglicht interaktive Visualisierungen und Analysen.
 
-**Funktionen:**
-- `load_data(path)`: Lädt `.xlsx`, ersetzt `-99`, wandelt in `Int64`
-- `load_synth_json(path)`: Liest komplexe JSON-Struktur, wandelt sie in DataFrame um und normalisiert verschachtelte Antwortformate
+### Hauptfunktionalität:
 
-**Besonderheiten:**
-- Kennt spezielle Fragen wie `Q3` (Freitext) und `Q17` (multiple)
-- Nutzt `question_meta` zur Interpretation
+- Die Anwendung lädt den **Originaldatensatz** (Excel) sowie die **synthetisch generierten Persona-Antworten** (JSON).
+- Nutzer:innen können über ein Dropdown-Menü eine bestimmte Frage auswählen.
+- Die Anwendung zeigt für jede Frage:
+  - Die Originalverteilung der Antworten
+  - Optional: Die synthetische Verteilung (vergleichend)
+- Die Visualisierung erfolgt über `matplotlib`, und die Verteilungen werden tabellarisch ergänzt.
 
----
+### Parameterverwaltung:
 
-### `meta.py`
-
-Metadaten der Umfrage: Definitionen aller Fragen inklusive Typ (`single`, `multiple`, `freetext`) und Labels.
-
-**Struktur:**
-- `question_meta`: dict mit Schlüssel = Frageschlüssel (z. B. `Q2A`) und Werten wie `text`, `labels`, `type`, `parent`
+- URL-Query-Parameter (`?selection=Q1&compare=true`) steuern die Vorauswahl der Frage und den Vergleichsmodus.
+- Der Zustand (z. B. aktuelle Auswahl) wird in der `st.session_state` gespeichert und synchronisiert.
 
 ---
 
-### `explore.py`
+## Datenverarbeitung (Modul: `data_loader.py`)
 
-Visualisierung einzelner Fragen mit `matplotlib`.
+Dieses Modul verarbeitet Original- und synthetische Daten und bereitet sie für die Analyse vor.
 
-**Funktionen:**
-- `explore_single(df, key, meta)`: Einzelauswahl-Fragen (Barplot)
-- `explore_multiple(df, key, meta)`: Mehrfachauswahl-Fragen (Barplot)
-- `explore_freetext(df, key, meta)`: Top 10 Freitextantworten (Horizontalbar)
+### Funktionen:
 
-**Ausgabe:** Matplotlib-Figur und Pandas-DataFrame als Zusammenfassung
+- `load_data(path: str) -> pd.DataFrame`:
+  - Lädt Excel-Datei mit Fragebogendaten
+  - Wandelt `-99` als fehlend, ersetzt `NaN` → `-99`
+  - Alle Fragenummern (`Q...`) werden in Integer-Felder überführt
+
+- `load_synth_json(path: str) -> pd.DataFrame`:
+  - Lädt komplex strukturierte JSON-Dateien mit verschachtelten Antwortformaten
+  - Wandelt Freitext, Single-Choice und Multi-Choice in tabellarische Form
+  - Erkennt spezielle Formate wie `Q17` (Mehrfachangabe), `Q3` (Freitext)
+  - Ergänzt fehlende Spalten gemäß `question_meta`, um einen vollständigen DataFrame zu erzeugen
 
 ---
 
-### `clean_personas.py`
+## Metadatenstruktur (Modul: `meta.py`)
 
-Kommandozeilentool zum Vereinheitlichen von Persona-JSON-Dateien.
+Das Modul enthält die vollständige **Fragemetastruktur** in Form eines Dictionaries `question_meta`.
 
-**Funktionen:**
-- Entfernt `persona_id`
-- Vereinheitlicht `"name"` → `"persona"`
-- Vereinheitlicht `"answers"` → `"responses"`
+### Struktur:
 
-**CLI-Aufruf:**  
+- Jeder Schlüssel (`Q1`, `Q2A`, ...) beschreibt eine Frage oder Unterfrage
+- Informationen pro Frage:
+  - `text`: Vollständiger Fragetext
+  - `type`: `single`, `multiple`, `freetext`, `group`
+  - `labels`: Mapping von Antwortcodes auf Text (z. B. {1: "Ja", 2: "Nein"})
+  - `parent`: Gruppenzugehörigkeit bei Unterfragen
+
+Dieses Mapping wird für Visualisierung, Parsing und Typerkennung verwendet.
+
+---
+
+## Visualisierung (Modul: `explore.py`)
+
+Das Visualisierungsmodul erzeugt Plots und Tabellen zur Antwortverteilung.
+
+### Funktionen:
+
+- `explore_single(df, key, meta, color='C0')`:
+  - Visualisiert eine Single-Choice-Frage
+  - Zeigt Balkendiagramm und Prozentwerte für jede Antwortoption
+
+- `explore_multiple(df, key, meta, colors=(...))`:
+  - Visualisiert Multiple-Choice-Fragen (z. B. bei `Q17`)
+  - Balken in verschiedenen Farben, Ausgabe als DataFrame
+
+- `explore_freetext(df, key, meta, color='C0')`:
+  - Zeigt die Top-10 häufigsten Freitextantworten als horizontales Balkendiagramm
+
+Alle Funktionen liefern:
+- Ein `matplotlib`-Figure-Objekt
+- Eine Pandas-Tabelle mit Häufigkeiten bzw. Prozentwerten
+
+---
+
+## Datenbereinigung (Modul: `clean_personas.py`)
+
+Kommandozeilentool zur Vereinheitlichung synthetischer Persona-Daten.
+
+### Schritte:
+
+1. Entfernt überflüssige Schlüssel wie `persona_id`
+2. Vereinheitlicht `"name"` → `"persona"`
+3. Bündelt `"answers"` unter `"responses"`
+
+**Eingabe/Output:**  
+Nutzt standardmäßig `"persona_beer_answers_regional.json"` und schreibt `"persona_beer_answers_clean.json"`.
+
+**Aufrufbeispiel:**
 ```bash
 python clean_personas.py -i input.json -o output.json
 ```
 
 ---
 
-### `extract_csv.py`
+## Datenexport (Modul: `extract_csv.py`)
 
-Extrahiert Antworten aus JSON in CSV und Excel für weiterführende Analysen.
+Exportiert bereinigte JSON-Personas in `.csv` und `.xlsx`.
 
-**Funktionen:**
-- Entfernt Sonderzeichen aus Keys für Excel-Kompatibilität
-- Erstellt Spalten für verschachtelte Antworten
-- Schreibt zwei Ausgaben: `.csv` und `.xlsx`
+### Funktionen:
 
-**CLI-Aufruf:**
+- Flacht verschachtelte Strukturen ab (z. B. `"Frage 2": {"1": ..., "2": ...}` → `"Frage 2_1"`, ...)
+- Entfernt Sonderzeichen aus Spaltennamen für Excel-Kompatibilität
+- Sortiert Spalten logisch nach Fragestruktur (zuerst Q1, dann Q2_1, etc.)
+- Speichert Ausgabe sowohl als `.csv` als auch `.xlsx`
+
+**Aufruf:**
 ```bash
 python extract_csv.py -i input.json -o output.csv
 ```
 
 ---
 
-### `screenshot.py`
+## Automatisiertes Screenshot-Tool (Modul: `screenshot.py`)
 
-Automatisiertes Screenshot-Tool zur Visualisierung aller Fragenseiten in der Webanwendung.
+Erzeugt automatisch Screenshots aller Frageseiten aus der Streamlit-App.
 
-**Ablauf:**
-- Öffnet per Selenium jede Frage (URL-Query)
-- Erzeugt PNG-Screenshot pro Seite
-- Nutzt `meta.py` für die Fragenschlüssel
+### Ablauf:
 
-**Technik:** `selenium`, `webdriver_manager`, `chromedriver` (headless)
+- Nutzt `selenium` mit einem Headless-Chrome-Browser
+- Iteriert über alle Fragencodes (`Q1`, `Q2A`, ...)
+- Öffnet jeweils die Webansicht mit `?selection=<frage>&compare=true`
+- Speichert Screenshot als `.png` im `screenshots/`-Ordner
+
+**Einsatz:** Für Doku, Review oder Präsentation der grafischen Ausgaben
 
 ---
 
@@ -108,4 +143,4 @@ Automatisiertes Screenshot-Tool zur Visualisierung aller Fragenseiten in der Web
 - `matplotlib`
 - `selenium`
 - `webdriver_manager`
-- `openpyxl` (für `.xlsx`)
+- `openpyxl`

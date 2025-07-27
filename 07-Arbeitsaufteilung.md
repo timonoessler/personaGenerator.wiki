@@ -1,6 +1,16 @@
 Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder dokumentiert. 
 
 ### Niko Biebl:
+- Konzeption des Forschungsprojekts
+- Ausfüllen des Strukturblatts
+- Paper Lead
+- Kapitel: 1, 6, 7, 8 (ca. 3 Seiten)
+
+### Julian Marquardt:
+- Konzeption des Forschungsprojekts
+- Ausfüllen des Strukturblatts
+- Paper Lead
+- Kapitel: 2 (ca. 3 Seiten)
 
 ### David D’Amico:
 
@@ -9,8 +19,6 @@ Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder
 - Data Collection
 - Process Visualisation 
 - Chapter: 3.2
-
-### Julian Marquardt:
 
 ### Timo Nössler: 
 - Prompt-Engineering

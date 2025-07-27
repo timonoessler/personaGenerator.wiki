@@ -101,18 +101,30 @@ src/
 ## Datenfluss (vereinfacht)
 
 ```mermaid
-flowchart LR
-  A1[Fragen (JSON)]
-  A2[Persona-Datensatz (CSV)]
-  A3[Mapping und Namensliste]
+flowchart TD
+    D1[dataset_generator.py\nErzeugt synthetische Demografie]
+    D2[erweiterter_persona_datensatz.csv]
 
-  A2 --> B1[persona_generator.py]
-  A3 --> B1
-  B1 --> B2[persona_results.json]
+    G1[persona_generator.py\nErzeugt GPT-basierte Personas]
+    G2[persona_results.json]
 
-  A1 --> C1[answerer.py]
-  B2 --> C1
-  C1 --> D1[persona_beer_answers_regional.json]
+    A1[input_questions.json]
+    A2[answer_format.json]
+
+    Q1[answerer.py\nErzeugt Antworten über API]
+    Q2[persona_beer_answers_regional.json]
+
+    API[api_connection.py\nGPT API-Anbindung]
+
+    D1 --> D2
+    D2 --> G1
+    G1 --> G2
+    G2 --> Q1
+    A1 --> Q1
+    A2 --> Q1
+    Q1 --> Q2
+    Q1 --> API
+    API --> Q1
 ```
 
 ---

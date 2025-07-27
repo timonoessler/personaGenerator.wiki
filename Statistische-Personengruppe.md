@@ -1,6 +1,6 @@
-# 🧍‍♀️🧍‍♂️ Persona-Attributsübersicht
+# Persona-Attributsübersicht
 
-## 🎯 Grundstruktur der Persona-Attribute
+## Grundstruktur der Persona-Attribute
 
 Die folgenden Merkmale werden bei der Erstellung von 100 unterschiedlichen Personas berücksichtigt:
 
@@ -17,20 +17,9 @@ Die folgenden Merkmale werden bei der Erstellung von 100 unterschiedlichen Perso
 | **Einkommen (Median jährlich)** | 16–24 Jahre: 15.400 €, 25–34 Jahre: 41.800 € |
 | **Gesundheitsbewusstsein** | Skala 0.51–1.00 |
 
-### 📚 Quellenverweise
-
-- Alter & Geschlecht: [Demografie BW](https://www.demografie-portal.de/DE/Fakten/bevoelkerung-altersstruktur-baden-wuerttemberg.html)
-- Wohnort: [Statistik BW](https://www.statistik-bw.de/Service/Veroeff/Monatshefte/20160401)
-- Bildungsgrad: [Statista Bildung](https://de.statista.com/statistik/daten/studie/1425255/umfrage/umfrage-zur-schulbildung-nach-generationen/)
-- Familienstand: [Statistik BW Ehestand](https://www.statistik-bw.de/Presse/Pressemitteilungen/2023194)
-- Erwerbstätigkeit: [Statistik BW Erwerbstätigkeit](https://www.statistik-bw.de/Arbeit/Erwerbsbeteiligung/MZ-ET-QuotAltGeschl.jsp)
-- Freizeitverhalten: [Statista Freizeit Z](https://de.statista.com/statistik/daten/studie/792021/umfrage/lieblingsfreizeitbeschaeftigungen-generation-z/)
-- Gesundheitsbewusstsein: [Pronova BKK](https://www.pronovabkk.de/unternehmen/presse/pressemitteilungen/pressemitteilungen-2022/gesundheitsbewusstsein-der-generation-z-waechst.html)
-- Einkommen: [Business Insider](https://www.businessinsider.de/wirtschaft/finanzen/so-viel-geld-verdienen-die-menschen-in-deutschland-mit-20-30-und-40-jahren-im-durchschnitt/)
-
 ---
 
-## 🧩 Template für die Persona-Generierung (Prompt-Template)
+## Template für die Persona-Generierung (Prompt-Template)
 
 ```text
 Deine Aufgabe ist es den gegeben Fragebogen als die folgende Persona auszufüllen. Du darfst nicht halluzinieren. Deine Antworten sollten sich an den gegebenen Merkmalen der Persona orientieren. Versuche dich so gut wie möglich in die Persona hineinzuversetzen. Beantworte die Fragen anhand der vorgegebenen Antwortmöglichkeiten.
@@ -48,7 +37,7 @@ Das ist der auszufüllende Fragebogen:
 
 ---
 
-## 🗂️ Attribut-Matrix zur Datenabdeckung
+## Attribut-Matrix zur Datenabdeckung
 
 | Merkmal             | Beschreibung                                 | Beispielwerte                                       | Vorhanden |
 |---------------------|----------------------------------------------|-----------------------------------------------------|-----------|
@@ -57,7 +46,7 @@ Das ist der auszufüllende Fragebogen:
 | Einkommen           | Monatliches Einkommen (oder jährlich)        | z. B. "unter 500 €", "1000–1500 €", "über 2000 €"    | ✅ Ja      |
 | Freizeitverhalten   | Typische Hobbies                             | z. B. "Gaming", "Sport", "Clubbing", "Social Media" | ✅ Ja      |
 
-### ❌ Ignorierte Merkmale
+### Ignorierte Merkmale
 
 | Merkmal             | Beschreibung                                 | Beispielwerte                                       |
 |---------------------|----------------------------------------------|-----------------------------------------------------|
@@ -69,3 +58,13 @@ Das ist der auszufüllende Fragebogen:
 
 ---
 
+### Quellenverweise
+
+- Alter & Geschlecht: [Demografie BW](https://www.demografie-portal.de/DE/Fakten/bevoelkerung-altersstruktur-baden-wuerttemberg.html)
+- Wohnort: [Statistik BW](https://www.statistik-bw.de/Service/Veroeff/Monatshefte/20160401)
+- Bildungsgrad: [Statista Bildung](https://de.statista.com/statistik/daten/studie/1425255/umfrage/umfrage-zur-schulbildung-nach-generationen/)
+- Familienstand: [Statistik BW Ehestand](https://www.statistik-bw.de/Presse/Pressemitteilungen/2023194)
+- Erwerbstätigkeit: [Statistik BW Erwerbstätigkeit](https://www.statistik-bw.de/Arbeit/Erwerbsbeteiligung/MZ-ET-QuotAltGeschl.jsp)
+- Freizeitverhalten: [Statista Freizeit Z](https://de.statista.com/statistik/daten/studie/792021/umfrage/lieblingsfreizeitbeschaeftigungen-generation-z/)
+- Gesundheitsbewusstsein: [Pronova BKK](https://www.pronovabkk.de/unternehmen/presse/pressemitteilungen/pressemitteilungen-2022/gesundheitsbewusstsein-der-generation-z-waechst.html)
+- Einkommen: [Business Insider](https://www.businessinsider.de/wirtschaft/finanzen/so-viel-geld-verdienen-die-menschen-in-deutschland-mit-20-30-und-40-jahren-im-durchschnitt/)

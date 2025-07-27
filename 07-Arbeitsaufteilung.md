@@ -19,12 +19,14 @@ Im Folgenden ist die grobe Arbeitsaufteilung auf die einzelnen Gruppenmitglieder
 - Erstellung der Feature-Verteilungen
 - Visualisierung des Gesamtprozesses und der einzelnen Teilprozesse des Frameworks
 - Verfassen von Kapitel 3.2
+- Data Lead
 
 ### Timo Nössler: 
 - Konzeptionierung, Erstellen und itterieren der verschiedenen Prompt-Evolutionsstufen
 - Programmierung des Dataset & Persoa Generators
 - Aufbau und Pflege des Wikis sowie der Dokumentation
 - Verfassen von Kapitel 3.1, 3.2, 3.3 & 3.4
+- Technical Lead
 
 ## Gruppe 3
 ### Philipp Staufenberger:

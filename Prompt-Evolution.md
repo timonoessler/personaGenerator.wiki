@@ -115,3 +115,28 @@ Beispiel: Kein Fitnessstudio + täglicher Kraftsport = inkonsistent.
 | 5       | Antwortformat definieren (`answer_format.json`) | Kompatibilität & Auswertung       |
 | 6       | Kontextsensitive Ergänzung (Biermarke)   | Realismus, regionale Einbettung     |
 | 7       | Konsistenz innerhalb der Antworten       | Glaubwürdigkeit der Persona         |
+
+## Endversion: Prompt 2 (Vollständig integriert & strukturiert)
+
+```text
+Beantworte nacheinander als jeweils eine Persona aus der Liste (persona_result.json) die Fragen (input_questions.json).
+Nutze die 'options', die zu den Fragen gehören, um die Fragen zu beantworten. Daraus ergeben sich numerische
+Werte als Antworten. Achte darauf, dass manche Fragen mehrere Antwortmöglichkeiten haben,
+die du dann in der Antwort berücksichtigen musst.
+Gib die Antworten als ein JSON-Objekt mit dem Schlüssel 'answers' aus, wobei 'answers'
+eine Liste von Antwort-Objekten (jeweils eines pro Persona) ist.
+Nutze als Antwortformat answer_format.json, um die Antworten zu strukturieren.
+
+Wähle anhand der beer_preference bei Frage 3 eine passende existierende Biermarke.
+Bevorzugt aus der Region Baden-Württemberg. Achte zusätzlich auf stringente Antworten innerhalb einer
+Persona.
+
+persona_result.json:
+[Beispielhafte Persona-Liste]
+
+input_questions.json:
+[Fragenkatalog mit Antwortoptionen]
+
+answer_format.json:
+[Struktur für Antwortobjekt]
+```

@@ -1,11 +1,11 @@
 # 📄 BISE Submission Guidelines (Zusammenfassung auf Deutsch)
 
-## 🔍 Review-Prozess
+## Review-Prozess
 - **Double-Blind Peer Review**: Weder Autor:innen noch Reviewer kennen die Identität der jeweils anderen Partei.
 - **Keine parallele Einreichung** bei Konferenzen/Zeitschriften, die Copyright beanspruchen.
 - **AI-Tools** (z. B. ChatGPT): Dürfen über reine Sprachkorrektur hinaus nur mit Offenlegung im Cover Letter verwendet werden.
 
-## 📌 Allgemeine Anforderungen
+## Allgemeine Anforderungen
 - Einhaltung des **AIS Code of Conduct** ist verpflichtend.
 - **Erweiterte Konferenz-/Workshop-Paper** sind zulässig, sofern keine Urheberrechtsverletzung besteht.
 - Der **Cover Letter** muss alle relevanten Vorarbeiten aufführen (auch eigene Conference Papers).
@@ -13,38 +13,38 @@
 
 ---
 
-## 📚 Beitragstypen
+## Beitragstypen
 
-### 🧠 Research Articles
+### Research Articles
 - Vollständige empirische oder theoretische Forschungsarbeiten.
 - Signifikanter und origineller Beitrag zu IS-Themen.
 
-### 📑 Registered Reports
+### Registered Reports
 - Fokus auf Fragestellung & Methodik.
 - Begutachtung vor Datenerhebung.
 - Nur für die Abteilung **Human Computer Interaction and Social Computing**.
 
-### 📝 Research Notes
+### Research Notes
 - Methodologische Kommentare, Forschungsperspektiven, neue Phänomene.
 - Max. **12 Seiten** oder **6.000 Wörter**.
 
-### 🧭 State-of-the-Art (SOTA) Articles
+### State-of-the-Art (SOTA) Articles
 - Systematische, integrierte Aufarbeitung eines Forschungsbereichs.
 - Klassifikation, Synthese, Trendanalyse.
 
-### 🚀 Catchwords Articles
+### Catchwords Articles
 - Neue Technologien/Konzepte („vor der Welle“).
 - Kurze, präzise Einführung & Bewertung.
 - Ziel: Demystifikation + Forschungsimpulse.
 - Vorschläge als **5–10 Sätze Teaser** an die zuständige Sektion.
 
-### 💬 Discussions
+### Discussions
 - Expertenstatements zu relevanten Themen.
 - Vorschläge ebenfalls als **5–10 Sätze Teaser**.
 
 ---
 
-## 📏 Umfang & Formatierung
+## Umfang & Formatierung
 
 - **Standard-Länge**: ca. 20 Seiten (inkl. Abstract & Literaturverzeichnis)
 - **Maximal**: 36 Seiten (A4, 11pt Times New Roman, 1.5 Zeilenabstand, Ränder: 25/25/20/25mm)
@@ -52,14 +52,14 @@
 - Eine **ganze Seite Abbildung** = ca. 500 Wörter
 - Templates (empfohlen): [Word](#) / [LaTeX](#)
 
-### 📎 Inhalte der Einreichung
+### Inhalte der Einreichung
 - Cover Letter
 - Titelblatt (mit Titel, Autor:innen, Affiliations, Korrespondenzadresse)
 - **Blinded Manuscript** (ohne Namen, Grant-Referenzen, Metadaten, Links)
 - Weitere Materialien (z. B. Fragebögen, Vorversionen)
 - Abbildungen separat (für finale Einreichung)
 
-### 📄 Abstract (nicht bei Catchwords)
+### Abstract (nicht bei Catchwords)
 Strukturierte Darstellung:
 - **Problemstellung**
 - **Relevanz**
@@ -72,7 +72,7 @@ Keine Personalpronomen (z. B. „wir“). Max. 8 **Keywords**, z. B.:
 
 ---
 
-## 📊 Abbildungen & Tabellen
+## Abbildungen & Tabellen
 
 - Beschriftung unter der Abbildung: `Figure 1: Beschreibung`
 - Keine Hinweise wie „folgende Abbildung“
@@ -86,7 +86,7 @@ Keine Personalpronomen (z. B. „wir“). Max. 8 **Keywords**, z. B.:
 
 ---
 
-## 🔗 Sonstige Hinweise
+## Sonstige Hinweise
 
 ### Fußnoten
 - Nur bei zwingender Notwendigkeit verwenden.
@@ -99,7 +99,7 @@ Keine Personalpronomen (z. B. „wir“). Max. 8 **Keywords**, z. B.:
 
 ---
 
-## 📚 Zitierstil
+## Zitierstil
 
 - **Springer Basic Style**
 - Unterstützt von Citavi, EndNote, Mendeley
@@ -110,7 +110,7 @@ Keine Personalpronomen (z. B. „wir“). Max. 8 **Keywords**, z. B.:
 
 ---
 
-## 📬 Einreichung
+## Einreichung
 
 - Research Articles, Notes, SOTA, Registered Reports:  
   Online: [http://www.editorialmanager.com/buis/](http://www.editorialmanager.com/buis/)
@@ -119,7 +119,7 @@ Keine Personalpronomen (z. B. „wir“). Max. 8 **Keywords**, z. B.:
 
 ---
 
-## 🔄 Reviewprozess
+## Reviewprozess
 
 - Double-Blind mit mindestens zwei Gutachter:innen
 - Meist 2–3 Review-Runden
